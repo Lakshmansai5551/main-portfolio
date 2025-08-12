@@ -1,0 +1,73 @@
+export const content = {
+  hero: {
+    name: "Lakshman Sai Elisetty",
+    title: "Aspiring Software Developer | Full Stack Enthusiast",
+    tagline: "Building thoughtful, performant web experiences with modern tools.",
+  },
+  about: {
+    from: "Madanapalle, Andhra Pradesh",
+    education: {
+      degree: "B.Tech in Computer Science Engineering",
+      college: "Madanapalle Institute of Technology & Science",
+      years: "2022–2026",
+      cgpa: "8.91",
+    },
+    skills: [
+      "Python",
+      "Java",
+      "HTML",
+      "CSS",
+      "JavaScript",
+      "MySQL",
+      "MongoDB",
+      "Data Structures & Algorithms",
+      "DBMS",
+    ],
+    interpersonal: ["Management", "Decision Making", "Adaptability"],
+  },
+  experience: [
+    {
+      company: "Slash Mark",
+      role: "Full Stack Development Intern",
+      period: "May–July 2024",
+      highlights: [
+        "End-to-end web application development using HTML, CSS, JavaScript, React.js, Node.js, Express.js, MongoDB",
+        "Built and deployed responsive, user-friendly applications",
+        "Worked with RESTful APIs, database design, Git/GitHub",
+      ],
+    },
+  ],
+  projects: [
+    {
+      title: "AI-Powered Study Assistant",
+      description:
+        "A productivity tool to reduce procrastination with smart scheduling and distraction blocking.",
+      features: [
+        "Smart scheduling",
+        "Distraction blocking",
+        "Calendar-based task management",
+      ],
+      tech: ["Python", "React Native", "Node.js", "OpenCV"],
+      github: undefined,
+      demo: undefined,
+    },
+  ],
+  achievements: {
+    highlights: [
+      "180+ problems solved on LeetCode & GeeksforGeeks",
+      "5-Star HackerRank badges in Python & Problem Solving",
+      "Qualified GATE CS 2025",
+      "Multiple hackathon & coding contest awards",
+    ],
+    certifications: [
+      "Python Bootcamp (Udemy)",
+      "Java (GeeksforGeeks)",
+      "SQL (HackerRank)",
+    ],
+  },
+  contact: {
+    email: "lakshmansai753@gmail.com",
+    linkedin: "https://www.linkedin.com/in/elisettylakshman-sai-741b73262/",
+    location: "Madanapalle, Andhra Pradesh",
+  },
+} as const;
