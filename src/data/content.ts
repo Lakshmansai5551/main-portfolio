@@ -36,6 +36,17 @@ export const content = {
         "Worked with RESTful APIs, database design, Git/GitHub",
       ],
     },
+    {
+      company: "Microsoft Initiative | Edunet Foundation (AICTE)",
+      role: "AI Intern – Foundations of Artificial Intelligence",
+      period: "April 2025 – May 2025",
+      highlights: [
+        "Completed a 4-week internship focusing on core AI, machine learning, and deep learning",
+        "Hands-on with Generative AI on Azure, including Computer Vision and Custom Vision demos",
+        "Built practical projects using neural networks and deep learning",
+        "Accessed curated learning on Microsoft Learn and joined interactive masterclasses",
+      ],
+    },
   ],
   projects: [
     {
@@ -57,7 +68,7 @@ export const content = {
       "180+ problems solved on LeetCode & GeeksforGeeks",
       "5-Star HackerRank badges in Python & Problem Solving",
       "Qualified GATE CS 2025",
-      "Multiple hackathon & coding contest awards",
+      "Coding contest awards",
     ],
     certifications: [
       "Python Bootcamp (Udemy)",
@@ -66,7 +77,7 @@ export const content = {
     ],
   },
   contact: {
-    email: "lakshmansai753@gmail.com",
+    email: "elisettylakshmansai@gmail.com",
     linkedin: "https://www.linkedin.com/in/elisettylakshman-sai-741b73262/",
     location: "Madanapalle, Andhra Pradesh",
   },

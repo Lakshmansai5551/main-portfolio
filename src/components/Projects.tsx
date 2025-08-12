@@ -1,8 +1,6 @@
 import { motion } from "framer-motion";
 import { content } from "@/data/content";
-import { Card, CardContent, CardFooter, CardHeader, CardTitle } from "@/components/ui/card";
-import { Button } from "@/components/ui/button";
-import { Github, ExternalLink } from "lucide-react";
+import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 
 const Projects = () => {
   const { projects } = content;
@@ -25,18 +23,6 @@ const Projects = () => {
                 </ul>
                 <div className="mt-3 text-xs text-muted-foreground">Tech: {p.tech.join(", ")}</div>
               </CardContent>
-              <CardFooter className="flex gap-3">
-                <Button variant="outline" asChild>
-                  <a href={p.github ?? '#'} aria-disabled={!p.github} className={!p.github ? 'pointer-events-none opacity-60' : ''}>
-                    <Github /> GitHub
-                  </a>
-                </Button>
-                <Button variant="default" asChild>
-                  <a href={p.demo ?? '#'} aria-disabled={!p.demo} className={!p.demo ? 'pointer-events-none opacity-60' : ''}>
-                    <ExternalLink /> Live Demo
-                  </a>
-                </Button>
-              </CardFooter>
             </Card>
           </motion.div>
         ))}
