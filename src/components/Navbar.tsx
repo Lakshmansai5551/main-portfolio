@@ -1,4 +1,4 @@
-import { ThemeToggle } from "./ThemeToggle";
+
 
 const links = [
   { href: "#home", label: "Home" },
@@ -20,12 +20,6 @@ const Navbar = () => {
               {l.label}
             </a>
           ))}
-        </div>
-        <div className="flex items-center gap-3">
-          <a href="#contact" className="hidden md:inline-block">
-            <span className="text-sm text-foreground story-link">Contact Me</span>
-          </a>
-          <ThemeToggle />
         </div>
       </nav>
     </header>

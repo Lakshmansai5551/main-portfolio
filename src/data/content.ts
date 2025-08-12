@@ -78,7 +78,8 @@ export const content = {
   },
   contact: {
     email: "elisettylakshmansai@gmail.com",
-    linkedin: "https://www.linkedin.com/in/elisettylakshman-sai-741b73262/",
+    linkedin: "https://www.linkedin.com/in/elisetty-lakshman-sai-741b73262?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app",
+    github: "https://github.com/Lakshmansai5551",
     location: "Madanapalle, Andhra Pradesh",
   },
 } as const;

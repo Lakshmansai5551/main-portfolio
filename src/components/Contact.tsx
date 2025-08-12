@@ -37,6 +37,7 @@ const Contact = () => {
         <div className="text-muted-foreground space-y-2">
           <p>Email: <a className="story-link" href={`mailto:${content.contact.email}`}>{content.contact.email}</a></p>
           <p>LinkedIn: <a className="story-link" href={content.contact.linkedin} target="_blank" rel="noopener noreferrer">{content.contact.linkedin}</a></p>
+          <p>GitHub: <a className="story-link" href={content.contact.github} target="_blank" rel="noopener noreferrer">{content.contact.github}</a></p>
           <p>Location: {content.contact.location}</p>
         </div>
         <form onSubmit={onSubmit} className="space-y-3">
