@@ -62,6 +62,19 @@ export const content = {
       github: undefined,
       demo: undefined,
     },
+    {
+      title: "Posture Detection System",
+      description:
+        "Real-time upper body posture monitoring using OpenCV and MediaPipe Pose to detect slouching and head tilt, providing warnings for sustained poor posture. Duration: 20 days. Environment: Windows. Role: Developer (Individual).",
+      features: [
+        "Real-time upper body posture monitoring",
+        "Detect slouching and head tilt",
+        "Real-time feedback with warning mechanism",
+      ],
+      tech: ["Python", "OpenCV", "MediaPipe", "Windows"],
+      github: undefined,
+      demo: undefined,
+    },
   ],
   achievements: {
     highlights: [

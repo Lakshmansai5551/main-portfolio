@@ -5,6 +5,7 @@ import { Textarea } from "@/components/ui/textarea";
 import { Button } from "@/components/ui/button";
 import { toast } from "@/hooks/use-toast";
 import { content } from "@/data/content";
+import { Github, Linkedin } from "lucide-react";
 
 const Contact = () => {
   const [loading, setLoading] = useState(false);
@@ -34,11 +35,21 @@ const Contact = () => {
         Contact
       </motion.h2>
       <div className="mt-6 grid gap-8 md:grid-cols-2">
-        <div className="text-muted-foreground space-y-2">
+        <div className="text-muted-foreground space-y-3">
           <p>Email: <a className="story-link" href={`mailto:${content.contact.email}`}>{content.contact.email}</a></p>
-          <p>LinkedIn: <a className="story-link" href={content.contact.linkedin} target="_blank" rel="noopener noreferrer">{content.contact.linkedin}</a></p>
-          <p>GitHub: <a className="story-link" href={content.contact.github} target="_blank" rel="noopener noreferrer">{content.contact.github}</a></p>
           <p>Location: {content.contact.location}</p>
+          <div className="flex gap-3 pt-2">
+            <Button variant="outline" asChild className="hover-scale">
+              <a href={content.contact.linkedin} target="_blank" rel="noopener noreferrer" aria-label="LinkedIn profile">
+                <Linkedin className="mr-2 size-4" /> LinkedIn
+              </a>
+            </Button>
+            <Button variant="outline" asChild className="hover-scale">
+              <a href={content.contact.github} target="_blank" rel="noopener noreferrer" aria-label="GitHub profile">
+                <Github className="mr-2 size-4" /> GitHub
+              </a>
+            </Button>
+          </div>
         </div>
         <form onSubmit={onSubmit} className="space-y-3">
           <div>
